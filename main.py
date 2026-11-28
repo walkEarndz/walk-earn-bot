@@ -1,7 +1,7 @@
 import telebot
 import sqlite3, random, time
 
-TOKEN = "PUT_YOUR_TOKEN_HERE"
+TOKEN = 9083890140:AAHj_cnIqWLvAXqx5K3wJz5NLTPud6s9fzk
 bot = telebot.TeleBot(TOKEN)
 
 conn = sqlite3.connect("walk.db", check_same_thread=False)
